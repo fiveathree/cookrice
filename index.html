@@ -367,6 +367,7 @@ footer span{background:var(--panel);color:var(--muted);padding:3px 10px;border-r
     <div class="acts">
       <button class="btn" data-act="work" id="btnWork">去打工</button>
       <button class="btn" data-act="codex">食譜圖鑑</button>
+      <button class="btn" data-act="move">存檔</button>
       <button class="btn" data-act="reset" id="btnReset">重新開始</button>
     </div>
   </header>
@@ -382,6 +383,7 @@ footer span{background:var(--panel);color:var(--muted);padding:3px 10px;border-r
 <div class="overlay" id="ov" hidden><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
 <div class="toast" id="toast" hidden></div>
 
+<script src="save-transfer.js"></script>
 <script>
 'use strict';
 /* ================= 資料 ================= */
@@ -1497,6 +1499,7 @@ function init(){
       case'work':work();break;
       case'codex':showCodex();break;
       case'close':closeSheet();break;
+      case'move':openSaveTransfer({id:'cookrice',name:'煮飯仔',keys:[KEY],flush:save,check:(k,s)=>s.day>=1&&Number.isFinite(s.money)&&Number.isFinite(s.exp)&&Object.hasOwn(SC,s.scene)&&Array.isArray(s.opened)&&s.opened.every(x=>Object.hasOwn(SC,x))&&Array.isArray(s.pot)&&['codex','stock','sel','src','wareLv'].every(x=>s[x]&&typeof s[x]==='object'&&!Array.isArray(s[x]))});break;
       case'reset':reset();break;
     }
   });
