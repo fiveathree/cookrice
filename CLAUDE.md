@@ -20,7 +20,7 @@
 - **介面文字一律用香港廣東話書面語**（「撳」「落鑊」「睇下」「唔夠錢」）。用戶講廣東話，答佢都用廣東話。
 - 用戶唔係寫程式出身。教佢自己做設定（GitHub Pages、Cloudflare 之類）就要由頭一步步講，掣同選單名要啱最新版本。
 - Commit message：第一行廣東話摘要，下面英文 bullet 講改咗乜。
-- Git 作者：`fiveathree <fiveathree@gmail.com>`，直接 push 去 `main`。
+- Git 作者：`fiveathree <fiveathree@users.noreply.github.com>`，直接 push 去 `main`。
 - 唔好加外部 JS 庫。字型只用 Google Fonts：LXGW WenKai TC（標題）、Noto Sans HK（內文）、IBM Plex Mono（數字），全部要有後備字型。
 - 顏色全部用 CSS token（`:root`），淺色同深色模式都要掂。每個場景喺 `body[data-scene=…]` 改 `--acc`。
 - 有動畫就要尊重 `prefers-reduced-motion`（而家有一條全域規則熄晒）。
